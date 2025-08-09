@@ -1,0 +1,14 @@
+C:\Users\DELL\Desktop\EJERCICIO-POO\XXXO\bin\Debug\net9.0\XXXO.exe
+C:\Users\DELL\Desktop\EJERCICIO-POO\XXXO\bin\Debug\net9.0\XXXO.deps.json
+C:\Users\DELL\Desktop\EJERCICIO-POO\XXXO\bin\Debug\net9.0\XXXO.runtimeconfig.json
+C:\Users\DELL\Desktop\EJERCICIO-POO\XXXO\bin\Debug\net9.0\XXXO.dll
+C:\Users\DELL\Desktop\EJERCICIO-POO\XXXO\bin\Debug\net9.0\XXXO.pdb
+C:\Users\DELL\Desktop\EJERCICIO-POO\XXXO\obj\Debug\net9.0\XXXO.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\DELL\Desktop\EJERCICIO-POO\XXXO\obj\Debug\net9.0\XXXO.AssemblyInfoInputs.cache
+C:\Users\DELL\Desktop\EJERCICIO-POO\XXXO\obj\Debug\net9.0\XXXO.AssemblyInfo.cs
+C:\Users\DELL\Desktop\EJERCICIO-POO\XXXO\obj\Debug\net9.0\XXXO.csproj.CoreCompileInputs.cache
+C:\Users\DELL\Desktop\EJERCICIO-POO\XXXO\obj\Debug\net9.0\XXXO.dll
+C:\Users\DELL\Desktop\EJERCICIO-POO\XXXO\obj\Debug\net9.0\refint\XXXO.dll
+C:\Users\DELL\Desktop\EJERCICIO-POO\XXXO\obj\Debug\net9.0\XXXO.pdb
+C:\Users\DELL\Desktop\EJERCICIO-POO\XXXO\obj\Debug\net9.0\XXXO.genruntimeconfig.cache
+C:\Users\DELL\Desktop\EJERCICIO-POO\XXXO\obj\Debug\net9.0\ref\XXXO.dll
